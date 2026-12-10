@@ -13,9 +13,6 @@
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
-}
-
-.page {
   color: var(--accent-color);
   background: var(--background-color) var(--page-pattern) fixed;
   font-family: var(--main-font);
@@ -86,13 +83,27 @@
   image-rendering: pixelated;
 }
 
-.filter-2 { filter: grayscale(0.65); }
-.filter-3 { filter: saturate(1.7); }
-.filter-4 { filter: hue-rotate(29deg); }
-.filter-5 { filter: invert(0.2); }
-.filter-6 { filter: sepia(0.65); }
-.filter-7 { filter: blur(2px); }
-.filter-8 { filter: hue-rotate(315deg) saturate(1.35) contrast(1.13); }
+.filter-2 {
+  filter: grayscale(0.65);
+}
+.filter-3 {
+  filter: saturate(1.7);
+}
+.filter-4 {
+  filter: hue-rotate(29deg);
+}
+.filter-5 {
+  filter: invert(0.2);
+}
+.filter-6 {
+  filter: sepia(0.65);
+}
+.filter-7 {
+  filter: blur(2px);
+}
+.filter-8 {
+  filter: hue-rotate(315deg) saturate(1.35) contrast(1.13);
+}
 
 .card__label {
   position: absolute;
